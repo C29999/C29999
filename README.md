@@ -1,6 +1,6 @@
 # Hi, I'm C29999 👋
 
-<img align="right" src="./assets/c29999-avatar.gif" width="160" height="200" alt="C29999 的动态人物形象" />
+<img align="right" src="https://raw.github.com/C29999/C29999/e9fcfd8fcdb3f81fdc3199fccc32bfba1063865a/assets/c29999-avatar.gif" width="160" height="200" alt="C29999 的动态人物形象" />
 
 **嵌入式软硬件开发 · 电机控制 · 移动机器人**
 
