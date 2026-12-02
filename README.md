@@ -1,18 +1,18 @@
 # Hi, I'm C29999 👋
 
-<img align="right" src="https://raw.github.com/C29999/C29999/e9fcfd8fcdb3f81fdc3199fccc32bfba1063865a/assets/c29999-avatar.gif" width="160" height="200" alt="C29999 的动态人物形象" />
+<img align="right" src="https://raw.github.com/C29999/C29999/e9fcfd8fcdb3f81fdc3199fccc32bfba1063865a/assets/c29999-avatar.gif" width="160" height="200" alt="C29999's animated avatar" />
 
-**嵌入式软硬件开发 · 电机控制 · 移动机器人**
+**Embedded Software & Hardware · Motor Control · Mobile Robotics**
 
-我是一名电子信息科学与技术专业的学生，喜欢把驱动、电路与控制算法落到真实硬件上。
+I'm an Electronic Information Science and Technology student who enjoys bringing drivers, circuits, and control algorithms to life on real hardware.
 
-从智能车竞赛到水下 / 水面机器人项目，我持续积累外设驱动、控制算法、PCB 设计与整机联调经验，也用 Python / PyQt 制作调试工具。
+From smart car competitions to underwater and surface robotics projects, I build experience in peripheral drivers, control algorithms, PCB design, and system integration. I also develop debugging tools with Python and PyQt.
 
-[技术博客](https://czxsblog.netlify.app/) · [我的开源项目](https://github.com/C29999?tab=repositories)
+[Technical Blog](https://czxsblog.netlify.app/) · [Open Source Projects](https://github.com/C29999?tab=repositories)
 
 <br clear="right" />
 
-## 用 C 介绍一下自己
+## About Me, in C
 
 ```c
 typedef struct {
@@ -30,30 +30,30 @@ const Developer c29999 = {
 };
 ```
 
-## 实践方向
+## What I Work On
 
-- **驱动与控制**：STM32 / ESP32 外设驱动、FreeRTOS 多任务、姿态解算；无刷电机 FOC / 六步换向与电流、速度、位置闭环调试。
-- **Linux 与视觉**：龙芯 2K0300 视觉巡线智能车，涉及 UVC 图像采集、赛道识别、路径决策，以及 TCP / PyQt5 联调。
-- **机器人**：参与 ROV 遥控与运动控制，以及 USV 的 ROS 2 / SLAM 导航集成、仿真验证和实机测试。
-- **硬件与结构**：嘉立创 EDA 双层 / 四层 PCB、Buck 电源、电机驱动、信号调理、CAN / RS-485 接口，以及 SolidWorks 结构设计。
+- **Drivers & Control:** STM32 / ESP32 peripheral drivers, FreeRTOS multitasking, and attitude estimation; brushless motor FOC / six-step commutation and closed-loop current, speed, and position tuning.
+- **Linux & Computer Vision:** A vision-guided smart car based on the Loongson 2K0300, covering UVC image capture, track detection, path planning, and TCP / PyQt5 integration and debugging.
+- **Robotics:** Contributing to ROV remote operation and motion control, as well as ROS 2 / SLAM navigation integration, simulation, and hardware testing for USVs.
+- **Hardware & Mechanical Design:** Two- and four-layer PCBs in JLCEDA, buck converters, motor drivers, signal conditioning, CAN / RS-485 interfaces, and mechanical design in SolidWorks.
 
-## 精选项目
+## Featured Projects
 
-| 项目 | 内容 | 技术 |
+| Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [FOC-Study](https://github.com/C29999/FOC-Study) | TC264D / DRV8313 开环无刷电机驱动实验，包含 PWM、故障关断与串口调试 | C · TC264D · PWM |
-| [longxingcoding](https://github.com/C29999/longxingcoding) | 龙芯主控智能车工程 | C++ · Linux · 龙芯 |
-| [春之雪上位机](https://github.com/C29999/host-computer) | GNSS / 船控、智能车图传与 CAN 电机调试工具 | Python · PyQt5 · CAN |
+| [FOC-Study](https://github.com/C29999/FOC-Study) | Open-loop brushless motor experiments with TC264D / DRV8313, including PWM, fault shutdown, and serial debugging | C · TC264D · PWM |
+| [longxingcoding](https://github.com/C29999/longxingcoding) | A smart car project built around a Loongson controller | C++ · Linux · Loongson |
+| [Desktop Control & Debugging Tools](https://github.com/C29999/host-computer) | Tools for GNSS / boat control, smart car video streaming, and CAN motor debugging | Python · PyQt5 · CAN |
 
-欢迎在相关仓库的 Issues 中交流实现、调试问题与改进思路。更多项目记录见[技术博客](https://czxsblog.netlify.app/)。
+Feel free to open an issue in the relevant repository to discuss implementation details, debugging, or improvements. More project notes are available on my [technical blog](https://czxsblog.netlify.app/).
 
 ## GitHub
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=C29999&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=C29999&show_icons=true&theme=tokyonight&hide_border=true&locale=en)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=C29999&layout=compact&langs_count=6&theme=tokyonight&hide_border=true)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=C29999&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=en)
 
 ![GitHub](https://img.shields.io/badge/GitHub-C29999-181717?style=flat-square&logo=github)
 
@@ -61,4 +61,4 @@ const Developer c29999 = {
 
 ---
 
-<sub>页面布局灵感来自 <a href="https://github.com/00lllooolll00">N1netyNine99</a>；人物形象、简介与项目内容为 C29999 的个人展示。</sub>
+<sub>Layout inspired by <a href="https://github.com/00lllooolll00">N1netyNine99</a>. The avatar, introduction, and projects showcase C29999's work.</sub>
