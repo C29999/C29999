@@ -38,8 +38,15 @@ const Developer c29999 = {
 
 - **Drivers & Control:** STM32 / ESP32 peripheral drivers, FreeRTOS multitasking, and attitude estimation; brushless motor FOC / six-step commutation and closed-loop current, speed, and position tuning.
 - **Linux & Computer Vision:** A vision-guided smart car based on the Loongson 2K0300, covering UVC image capture, track detection, path planning, and TCP / PyQt5 integration and debugging.
-- **Robotics:** Contributing to ROV remote operation and motion control, as well as ROS 2 / SLAM navigation integration, simulation, and hardware testing for USVs.
+- **Robotics:** Contributing to robotics R&D, with responsibilities including motor firmware development, PCB mainboard hardware design, and BSP software development and maintenance.
 - **Hardware & Mechanical Design:** Two- and four-layer PCBs in JLCEDA, buck converters, motor drivers, signal conditioning, CAN / RS-485 interfaces, and mechanical design in SolidWorks.
+
+## In Progress
+
+1. **Underwater Robotics:** Hardware and BSP software development.
+2. **22nd Smart Car Competition:** Sensored FOC design.
+3. **ROS 2 + SLAM:** Learning path planning.
+4. **AI Workflow Optimization:** Developing AI-SKILL tools for embedded development.
 
 ## Featured Projects
 
@@ -91,8 +98,15 @@ const Developer c29999 = {
 
 - **驱动与控制：** STM32 / ESP32 外设驱动、FreeRTOS 多任务与姿态估计；无刷电机 FOC / 六步换相，以及电流、速度和位置闭环调试。
 - **Linux 与机器视觉：** 基于龙芯 2K0300 的视觉智能车，涉及 UVC 图像采集、赛道检测、路径规划，以及 TCP / PyQt5 联调。
-- **机器人：** 参与 ROV 遥操作与运动控制，以及无人船的 ROS 2 / SLAM 导航集成、仿真和实机测试。
+- **机器人：** 参与机器人研发，负责电机固件开发，PCB主板硬件设计，BSP软件编写维护。
 - **硬件与机械设计：** 使用嘉立创 EDA 设计双层、四层 PCB，涉及降压电源、电机驱动、信号调理、CAN / RS-485 接口，并使用 SolidWorks 进行机械设计。
+
+## 开发 / 学习中
+
+1. **水下机器人：** 硬件 + 软件 BSP 开发。
+2. **第22届智能车竞赛：** 有感 FOC 设计。
+3. **ROS 2 + SLAM：** 路径规划学习中。
+4. **AI 工作流优化：** 嵌入式开发 AI-SKILL 工具。
 
 ## 代表项目
 
