@@ -57,6 +57,8 @@ Feel free to open an issue in the relevant repository to discuss implementation 
 
 # 你好，我是 C29999 👋
 
+<img align="right" src="https://raw.github.com/C29999/C29999/e9fcfd8fcdb3f81fdc3199fccc32bfba1063865a/assets/c29999-avatar.gif" width="160" height="200" alt="C29999 的动态头像" />
+
 **嵌入式软硬件 · 电机控制 · 移动机器人**
 
 我就读于成都锦城学院，专业是电子信息科学与技术，目前在重庆。我喜欢把驱动程序、电路和控制算法落到真实硬件上，让它们运行起来。
@@ -64,6 +66,8 @@ Feel free to open an issue in the relevant repository to discuss implementation 
 从智能车竞赛到水下机器人和无人船项目，我持续积累外设驱动、控制算法、PCB 设计与系统集成方面的经验，也使用 Python 和 PyQt 开发调试工具。
 
 [技术博客](https://czxsblog.netlify.app/) · [开源项目](https://github.com/C29999?tab=repositories)
+
+<br clear="right" />
 
 ## 用 C 语言介绍我
 
