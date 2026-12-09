@@ -46,7 +46,7 @@ const Developer c29999 = {
 1. **Underwater Robotics:** Hardware and BSP software development.
 2. **22nd Smart Car Competition:** Sensored FOC design.
 3. **ROS 2 + SLAM:** Learning path planning.
-4. **AI Workflow Optimization:** Developing AI-SKILL tools for embedded development.
+4. **AI Workflow Optimization:** Developing [AI-SKILL tools for embedded development](https://github.com/C29999/pcb-jlc-design.2.0).
 
 ## Featured Projects
 
@@ -106,7 +106,7 @@ const Developer c29999 = {
 1. **水下机器人：** 硬件 + 软件 BSP 开发。
 2. **第22届智能车竞赛：** 有感 FOC 设计。
 3. **ROS 2 + SLAM：** 路径规划学习中。
-4. **AI 工作流优化：** 嵌入式开发 AI-SKILL 工具。
+4. **AI 工作流优化：** [嵌入式开发 AI-SKILL 工具](https://github.com/C29999/pcb-jlc-design.2.0)。
 
 ## 代表项目
 
